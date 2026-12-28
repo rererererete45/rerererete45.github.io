@@ -12,8 +12,8 @@
   <meta property="og:description" content="철도사업 경제성 분석 경험을 바탕으로 교통수요예측과 편익 추정을 연구하려는 오재원의 포트폴리오">
   <meta property="og:url" content="https://rererererete45.github.io/rerererete45.github.io/">
 
-  <link rel="stylesheet" href="style.css?v=20261228a">
-  <script src="script.js?v=20261228a" defer></script>
+  <link rel="stylesheet" href="style.css?v=20261228b">
+  <script src="script.js?v=20261228b" defer></script>
   <style>
     /* 언어 전환 규칙은 외부 CSS가 캐시돼도 적용되도록 인라인으로 둔다 */
     html[data-lang="en"] .ko { display: none !important; }
@@ -33,7 +33,6 @@
       <nav class="desktop-nav" aria-label="주요 메뉴">
         <a href="#about"><span class="ko">소개</span><span class="en">About</span></a>
         <a href="#research"><span class="ko">연구 관심</span><span class="en">Interests</span></a>
-        <a href="#plan"><span class="ko">연구 계획</span><span class="en">Plan</span></a>
         <a href="#projects"><span class="ko">프로젝트</span><span class="en">Projects</span></a>
         <a href="#experience"><span class="ko">경력</span><span class="en">Experience</span></a>
         <a href="#education"><span class="ko">학력·발표</span><span class="en">Education</span></a>
@@ -59,7 +58,6 @@
     <nav id="mobile-menu" class="mobile-menu" aria-label="모바일 메뉴">
       <a href="#about"><span class="ko">소개</span><span class="en">About</span></a>
       <a href="#research"><span class="ko">연구 관심</span><span class="en">Interests</span></a>
-      <a href="#plan"><span class="ko">연구 계획</span><span class="en">Research plan</span></a>
       <a href="#projects"><span class="ko">프로젝트</span><span class="en">Projects</span></a>
       <a href="#experience"><span class="ko">경력</span><span class="en">Experience</span></a>
       <a href="#education"><span class="ko">학력·발표</span><span class="en">Education</span></a>
@@ -212,54 +210,6 @@
                 <span class="ko">시간대와 구간마다 다른 도시철도 혼잡을 실제 승객 자료로 예측하고, 그 결과를 노후 시설과 차량의 투자 판단에 쓰는 방법에 관심이 있습니다.</span>
                 <span class="en">Predicting crowding by time and section from real ridership data, and using it to inform investment in ageing facilities and trains.</span>
               </p>
-            </article>
-          </div>
-        </section>
-
-        <section class="resume-section" id="plan">
-          <header class="section-heading">
-            <div>
-              <p class="section-label">RESEARCH PLAN</p>
-              <h2><span class="ko">연구 계획</span><span class="en">Research plan</span></h2>
-            </div>
-          </header>
-
-          <div class="ongoing-list ongoing-single">
-            <article class="ongoing-card">
-              <div class="project-meta">
-                <span class="status status-amber"><span class="ko">구상 단계</span><span class="en">Idea stage</span></span>
-                <span><span class="ko">석사 과정에서 다루고 싶은 주제</span><span class="en">Topic I'd like to pursue in graduate school</span></span>
-              </div>
-              <h3><span class="ko">도시철도 혼잡도 예측을 철도 투자 편익 추정에 연결하기</span><span class="en">Linking metro crowding prediction to rail-investment benefits</span></h3>
-              <p class="ongoing-question">
-                <span class="ko">실제 승객 자료로 혼잡을 예측하면, 노후 철도 투자의 편익과 B/C는 얼마나 달라질까?</span>
-                <span class="en">If crowding is predicted from real ridership data, how much do the benefits and B/C of rail renewal change?</span>
-              </p>
-              <dl class="project-detail-body ongoing-body">
-                <div>
-                  <dt><span class="ko">배경</span><span class="en">Background</span></dt>
-                  <dd><span class="ko">노후 전동차와 철도시설의 투자효과 분석에 참여하면서, 수요 자료를 직접 다뤄 편익 추정까지 이어 보고 싶어 정한 주제입니다.</span><span class="en">The topic grew out of the two metro studies: I want to work with ridership data myself and carry it through to benefit estimation.</span></dd>
-                </div>
-                <div>
-                  <dt><span class="ko">데이터</span><span class="en">Data</span></dt>
-                  <dd><ul>
-                    <li><a href="https://data.seoul.go.kr/dataList/OA-12928/S/1/datasetView.do" target="_blank" rel="noreferrer"><span class="ko">서울교통공사 지하철혼잡도정보</span><span class="en">Seoul Metro crowding data</span></a> <span class="ko">(1~8호선, 30분 단위)</span><span class="en">(Lines 1–8, 30-minute intervals)</span></li>
-                    <li><a href="https://data.seoul.go.kr/dataList/OA-12252/S/1/datasetView.do" target="_blank" rel="noreferrer"><span class="ko">서울시 지하철 호선별 역별 시간대별 승하차 인원</span><span class="en">Seoul hourly boardings and alightings by station</span></a></li>
-                    <li><span class="ko">공개 자료만 사용하고, 용역에서 받은 자료는 쓰지 않습니다.</span><span class="en">Public data only; nothing received from clients will be used.</span></li>
-                  </ul></dd>
-                </div>
-                <div>
-                  <dt><span class="ko">방법(안)</span><span class="en">Method (draft)</span></dt>
-                  <dd><ul>
-                    <li><span class="ko">회귀모형을 기준으로 두고 머신러닝 모형과 비교해 시간대·구간별 혼잡도 예측</span><span class="en">Predict crowding by time and section, comparing machine-learning models with a regression baseline</span></li>
-                    <li><span class="ko">예측한 혼잡 변화를 편익으로 환산하고, 가정을 바꿔 가며 B/C 민감도 분석</span><span class="en">Convert predicted changes in crowding into benefits and test how B/C responds to the assumptions</span></li>
-                  </ul></dd>
-                </div>
-                <div>
-                  <dt><span class="ko">현재 상태</span><span class="en">Status</span></dt>
-                  <dd><span class="ko">주제를 정리하는 단계이며 아직 분석 결과는 없습니다.</span><span class="en">Still shaping the topic; no results yet.</span></dd>
-                </div>
-              </dl>
             </article>
           </div>
         </section>

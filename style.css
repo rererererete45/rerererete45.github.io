@@ -1289,6 +1289,7 @@ html:not([data-lang="en"]) .en { display: none !important; }
   .subsection-title span { font-size: 10px; color: var(--muted); }
 
   /* 학력·핵심 자격 */
+  #education { break-inside: avoid; }
   .resume-overview-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
   .overview-card, .education-card, .key-cert-card { min-height: 0; padding: 11px 13px; background: var(--fill); border: 0; border-radius: 0; box-shadow: none; }
   .card-topline { font-size: 9.5px; color: var(--muted); }
